@@ -1,0 +1,11 @@
+/bin/
+/.verify/
+/examples/output/
+__pycache__/
+
+# Local models used for benchmarks.
+/3dbenchy.stl
+/Voron_Design_Cube_v8.STL
+/Voron_Design_Cube_v8.STEP
+/dr_frosty-rack-20.stl
+/dr_frosty-lid-20_2.stl
